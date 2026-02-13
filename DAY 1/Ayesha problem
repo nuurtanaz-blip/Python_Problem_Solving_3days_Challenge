@@ -1,0 +1,2 @@
+N=int(input("Enter the change amount\n"))
+print(type(N))
